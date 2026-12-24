@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070C">
+  <title>CONNEXION X1 Ultra — Unleash the Next Level</title>
+  <meta name="description" content="Introducing the CONNEXION X1 Ultra. A flagship gaming smartphone engineered with Grade 5 titanium, Aetherion X10 silicon, CryoStream 3D cooling, a 165 Hz CrystalEdge Pro AMOLED display, and a 1-inch triple-camera system.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#overview">Skip to main content</a>
+
+  <!-- 1. Cinematic Loading Screen (dismisses immediately when essential assets load) -->
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading CONNEXION X1 Ultra">
+    <div class="loader__inner">
+      <div class="loader__wordmark" aria-hidden="true">CONNEXION</div>
+      <div class="loader__track" aria-hidden="true">
+        <div class="loader__bar" id="loader-bar"></div>
+      </div>
+      <div class="loader__status" id="loader-status">Initializing studio assets</div>
+    </div>
+  </div>
+
+  <!-- 2. Minimal Transparent Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a class="brand" href="#hero" aria-label="CONNEXION Home">
+        <svg class="brand__mark" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M19.5 6.5L11.2 6.5C7.8 6.5 5 9.3 5 12.7L5 15.3C5 18.7 7.8 21.5 11.2 21.5L19.5 21.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+          <path d="M13 14L23 14" stroke="#168CFF" stroke-width="2.4" stroke-linecap="square"/>
+          <circle cx="22" cy="7.5" r="2" fill="#00B8FF"/>
+        </svg>
+        <span class="brand__word">CONNEXION</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#performance">Performance</a>
+        <a href="#camera">Camera</a>
+        <a href="#design">Design</a>
+        <a href="#specifications">Specifications</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--nav" href="#overview">Discover</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="#overview" class="mobile-link">Overview</a>
+        <a href="#performance" class="mobile-link">Performance</a>
+        <a href="#display" class="mobile-link">Display</a>
+        <a href="#camera" class="mobile-link">Camera</a>
+        <a href="#design" class="mobile-link">Design</a>
+        <a href="#specifications" class="mobile-link">Specifications</a>
+        <a href="#overview" class="btn btn--primary mobile-menu__cta mobile-link">Discover X1 Ultra</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 3. Hero — Flagship Reveal -->
+    <section class="hero" id="hero" aria-label="CONNEXION X1 Ultra flagship reveal">
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--primary"></div>
+        <div class="hero__glow hero__glow--cyan"></div>
+      </div>
+
+      <div class="hero__layout container">
+        <div class="hero__copy">
+          <p class="eyebrow reveal-hero" style="--d:0ms">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            CONNEXION X1 Ultra
+          </p>
+          <h1 class="hero__title reveal-hero" style="--d:90ms">
+            UNLEASH<br>THE NEXT<br><span class="text-accent">LEVEL.</span>
+          </h1>
+          <p class="hero__lead reveal-hero" style="--d:180ms">
+            Machined from Grade 5 titanium with Aetherion X10 silicon, dual-stage vapor cooling, and a 165&nbsp;Hz CrystalEdge Pro AMOLED display built for sustained precision.
+          </p>
+          <div class="hero__cta-group reveal-hero" style="--d:260ms">
+            <a class="btn btn--primary" href="#overview">Explore Device</a>
+            <a class="btn btn--ghost" href="#performance">Discover Performance</a>
+          </div>
+          <div class="hero__meta reveal-hero" style="--d:340ms" aria-label="Key highlights">
+            <span>Aetherion X10 · 3&nbsp;nm</span>
+            <span class="meta-sep" aria-hidden="true"></span>
+            <span>165&nbsp;Hz LTPO AMOLED</span>
+            <span class="meta-sep" aria-hidden="true"></span>
+            <span>50&nbsp;MP 1-inch Sensor</span>
+          </div>
+        </div>
+
+        <div class="hero__stage" id="hero-stage">
+          <div class="hero__halo" aria-hidden="true"></div>
+          <div class="device-rig" id="hero-phone" data-tilt="hero" role="img" aria-label="CONNEXION X1 Ultra in Obsidian Black showing its Grade 5 titanium frame, chamfered edges, and edge-to-edge AMOLED display with abstract blue wave artwork">
+            <div class="device-3d device-3d--hero" data-finish="obsidian">
+              <!-- Thickness rails (left, right, top, bottom) -->
+              <div class="device__rail device__rail--left" aria-hidden="true">
+                <span class="rail-antenna rail-antenna--top"></span>
+                <span class="rail-antenna rail-antenna--bottom"></span>
+              </div>
+              <div class="device__rail device__rail--right" aria-hidden="true">
+                <span class="shoulder-trigger shoulder-trigger--top"></span>
+                <span class="hw-btn hw-btn--vol"></span>
+                <span class="hw-btn hw-btn--pwr"></span>
+                <span class="shoulder-trigger shoulder-trigger--bottom"></span>
+                <span class="rail-antenna rail-antenna--top"></span>
+                <span class="rail-antenna rail-antenna--bottom"></span>
+              </div>
+              <div class="device__rail device__rail--top" aria-hidden="true"></div>
+              <div class="device__rail device__rail--bottom" aria-hidden="true">
+                <span class="port-usbc"></span>
+                <span class="speaker-grille"></span>
+              </div>
+
+              <!-- Rear shell face (provides accurate thickness/edge silhouette behind front) -->
+              <div class="device__face device__face--back" aria-hidden="true">
+                <div class="back-contour"></div>
+                <div class="camera-island">
+                  <span class="lens lens--main"><span class="lens__glass"></span></span>
+                  <span class="lens lens--ultra"><span class="lens__glass"></span></span>
+                  <span class="lens lens--tele"><span class="lens__glass lens__glass--prism"></span></span>
+                  <span class="island-flash"></span>
+                  <span class="island-laser"></span>
+                </div>
+              </div>
+
+              <!-- Front OLED display face -->
+              <div class="device__face device__face--front">
+                <div class="device__bezel">
+                  <div class="device__screen">
+                    <img src="assets/images/hero-wallpaper.png" alt="Abstract midnight-blue metallic light wave display artwork on the CONNEXION X1 Ultra AMOLED screen" class="screen-art" decoding="sync" fetchpriority="high">
+                    <span class="screen-camera" aria-hidden="true"></span>
+                    <span class="screen-sheen" aria-hidden="true"></span>
+                  </div>
+                </div>
+                <span class="edge-rim" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="scroll-cue__line"></span>
+        <span class="scroll-cue__label">Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- 4. Product Introduction — Full Phone to Material Close-Up -->
+    <section class="intro section" id="overview" aria-labelledby="intro-heading">
+      <div class="container">
+        <div class="intro__header" data-reveal="up">
+          <p class="eyebrow">01 / Overview</p>
+          <h2 class="section-title section-title--xl" id="intro-heading">
+            Engineered as one<br><span class="text-muted">continuous silhouette.</span>
+          </h2>
+        </div>
+
+        <div class="intro__stage" id="intro-stage">
+          <div class="intro__sticky">
+            <div class="intro__backdrop-grid" aria-hidden="true"></div>
+            <div class="intro__rim-light" aria-hidden="true"></div>
+
+            <!-- Scroll-scrubbed transition from full horizontal hero angle into macro corner titanium close-up -->
+            <div class="intro__phone-wrap" id="intro-phone-wrap">
+              <div class="device-3d device-3d--intro" data-finish="obsidian" role="img" aria-label="Close-up architectural view of the CONNEXION X1 Ultra brushed black titanium frame and flush ultrasonic shoulder triggers">
+                <div class="device__rail device__rail--right" aria-hidden="true">
+                  <span class="shoulder-trigger shoulder-trigger--top"></span>
+                  <span class="hw-btn hw-btn--vol"></span>
+                  <span class="hw-btn hw-btn--pwr"></span>
+                  <span class="shoulder-trigger shoulder-trigger--bottom"></span>
+                </div>
+                <div class="device__rail device__rail--left" aria-hidden="true"></div>
+                <div class="device__rail device__rail--top" aria-hidden="true"></div>
+                <div class="device__rail device__rail--bottom" aria-hidden="true"></div>
+                <div class="device__face device__face--back" aria-hidden="true">
+                  <div class="back-contour"></div>
+                  <div class="back-mark">CONNEXION</div>
+                  <div class="camera-island">
+                    <span class="lens lens--main"><span class="lens__glass"></span></span>
+                    <span class="lens lens--ultra"><span class="lens__glass"></span></span>
+                    <span class="lens lens--tele"><span class="lens__glass lens__glass--prism"></span></span>
+                    <span class="island-flash"></span>
+                    <span class="island-laser"></span>
+                  </div>
+                </div>
+                <div class="device__face device__face--front">
+                  <div class="device__bezel">
+                    <div class="device__screen">
+                      <img src="assets/images/hero-wallpaper.png" alt="CONNEXION X1 Ultra OLED screen detail" class="screen-art" loading="lazy">
+                      <span class="screen-camera" aria-hidden="true"></span>
+                      <span class="screen-sheen" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="intro__callouts" aria-live="polite">
+              <article class="intro__note is-active" data-phase="0">
+                <span class="intro__note-kicker">Architecture</span>
+                <h3>Power beyond limits.</h3>
+                <p>At 8.3&nbsp;mm thin and 214&nbsp;g balanced across the center axis, every millimeter serves thermal headroom, rigidity, and marathon ergonomics.</p>
+              </article>
+              <article class="intro__note" data-phase="1">
+                <span class="intro__note-kicker">Materials</span>
+                <h3>Grade 5 titanium frame.</h3>
+                <p>Micro-blasted rails meet precision chamfered edges and flush ultrasonic shoulder triggers — zero protruding grips, zero visual noise.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="intro__pillars" data-reveal-group>
+          <div class="pillar">
+            <span class="pillar__value">8.3<small>mm</small></span>
+            <span class="pillar__label">Precision chassis profile</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar__value">214<small>g</small></span>
+            <span class="pillar__label">Balanced center-mass weight</span>
+          </div>
+          <div class="pillar">
+            <span class="pillar__value">IP68</span>
+            <span class="pillar__label">Sealed dust &amp; water protection</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Gaming Performance — Distinct Asymmetric Composition -->
+    <section class="performance section section--alt" id="performance" aria-labelledby="perf-heading">
+      <div class="container">
+        <div class="perf__layout">
+          <div class="perf__media" data-reveal="scale">
+            <figure class="hardware-frame hardware-frame--chip">
+              <img src="assets/images/chip-aetherion.png" alt="Artistic architectural render of the fictional Aetherion X10 3 nm gaming processor integrated with CryoStream 3D vapor-chamber cooling channels" width="1400" height="920" loading="lazy" class="hardware-frame__img">
+              <figcaption class="hardware-frame__tag">
+                <span>Aetherion X10</span>
+                <span>3 nm Architecture</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="perf__copy">
+            <div data-reveal="up">
+              <p class="eyebrow">02 / Performance</p>
+              <h2 class="section-title" id="perf-heading">
+                Sustained silicon.<br><span class="text-accent">Zero hesitation.</span>
+              </h2>
+              <p class="body-copy">
+                The fictional <strong>Aetherion X10</strong> pairs an octa-core CPU cluster (4.15&nbsp;GHz Prime core) with the hardware ray-tracing <strong>Vortex G92 GPU</strong> and a 48&nbsp;TOPS neural engine — designed to hold stable frame pacing across extended sessions.
+              </p>
+            </div>
+
+            <div class="cooling-block" data-reveal="up" style="--d:100ms">
+              <div class="cooling-block__line" aria-hidden="true"></div>
+              <div>
+                <h3 class="subheading">CryoStream 3D Dual-Stage Cooling</h3>
+                <p class="body-copy body-copy--sm">
+                  A 6,800&nbsp;mm² dual-stage vapor chamber bonds directly to a multilayer graphene-copper thermal sheet, drawing heat away from the SoC and battery across the titanium perimeter. Bypass Charging feeds power straight to the system during plugged-in play to limit thermal buildup.
+                </p>
+                <p class="spec-disclaimer">
+                  *All figures represent fictional product specifications and internal design targets for this concept launch, not verified real-world benchmarks.
+                </p>
+              </div>
+            </div>
+
+            <dl class="stat-grid" data-reveal-group>
+              <div class="stat">
+                <dt>Prime Core Clock</dt>
+                <dd><span data-count="4.15" data-decimals="2">4.15</span><small>GHz</small></dd>
+              </div>
+              <div class="stat">
+                <dt>Vapor Chamber Area</dt>
+                <dd><span data-count="6800" data-decimals="0" data-comma="true">6,800</span><small>mm²</small></dd>
+              </div>
+              <div class="stat">
+                <dt>Thermal Design Target</dt>
+                <dd>−<span data-count="9.5" data-decimals="1">9.5</span><small>°C</small></dd>
+              </div>
+              <div class="stat">
+                <dt>Neural Engine</dt>
+                <dd><span data-count="48" data-decimals="0">48</span><small>TOPS</small></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Immersive Display -->
+    <section class="display section" id="display" aria-labelledby="display-heading">
+      <div class="container">
+        <div class="display__header" data-reveal="up">
+          <p class="eyebrow">03 / Display</p>
+          <h2 class="section-title section-title--xl" id="display-heading">
+            CrystalEdge Pro.<br><span class="text-muted">Every frame sharp.</span>
+          </h2>
+          <p class="body-copy body-copy--centered">
+            A 6.82-inch QHD+ LTPO AMOLED panel engineered for deep obsidian blacks, adaptive 1–165&nbsp;Hz fluid motion, and crisp outdoor HDR legibility — framed by razor-thin symmetrical titanium bezels.
+          </p>
+        </div>
+
+        <div class="display__stage" id="display-stage">
+          <div class="display__glow" aria-hidden="true"></div>
+          <div class="display-device" id="display-device" data-parallax="0.06">
+            <div class="display-device__frame">
+              <div class="display-device__screen">
+                <img src="assets/images/display-game.png" alt="CONNEXION X1 Ultra 6.82-inch AMOLED display in landscape mode showing a vivid futuristic night motorsport scene with electric-blue and cyan light trails" width="1600" height="760" loading="lazy" class="display-device__img">
+                <span class="display-device__camera" aria-hidden="true"></span>
+                <span class="display-device__sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="display-device__trigger display-device__trigger--l" aria-hidden="true"></div>
+            <div class="display-device__trigger display-device__trigger--r" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="spec-strip" data-reveal="up">
+          <div class="spec-strip__item">
+            <span class="spec-strip__val">165<small>Hz</small></span>
+            <span class="spec-strip__lbl">Adaptive LTPO refresh (1–165 Hz)</span>
+          </div>
+          <div class="spec-strip__item">
+            <span class="spec-strip__val">3200<small>×1440</small></span>
+            <span class="spec-strip__lbl">QHD+ resolution · 515 ppi</span>
+          </div>
+          <div class="spec-strip__item">
+            <span class="spec-strip__val">3,200<small>nits</small></span>
+            <span class="spec-strip__lbl">Peak HDR brightness · 2,160 Hz PWM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Camera Showcase + Interactive Gallery -->
+    <section class="camera section section--alt" id="camera" aria-labelledby="camera-heading">
+      <div class="container">
+        <div class="camera__hero">
+          <div class="camera__intro" data-reveal="up">
+            <p class="eyebrow">04 / Camera</p>
+            <h2 class="section-title" id="camera-heading">
+              Flagship optics.<br><span class="text-accent">After dark.</span>
+            </h2>
+            <p class="body-copy">
+              Three matched sensors housed in a precision-machined titanium island. From a 1-inch primary lens with laser autofocus to a 75&nbsp;mm periscope telephoto, X1 Ultra captures low-light depth with natural restraint.
+            </p>
+            <ul class="lens-list">
+              <li>
+                <strong>50 MP Main</strong>
+                <span>1-inch sensor · 24 mm · f/1.6 · OIS</span>
+              </li>
+              <li>
+                <strong>48 MP Ultrawide</strong>
+                <span>14 mm · f/2.2 · 120° FOV · 2 cm Macro</span>
+              </li>
+              <li>
+                <strong>50 MP Periscope</strong>
+                <span>75 mm · 3.1× optical · f/2.0 · OIS</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="camera__macro" data-reveal="scale">
+            <figure class="hardware-frame hardware-frame--macro">
+              <img src="assets/images/camera-macro.png" alt="Extreme studio macro close-up of the CONNEXION X1 Ultra triple-camera system showing sapphire optical glass coatings, anodized lens barrels, and electric-blue chamfer accent ring" width="1400" height="920" loading="lazy" class="hardware-frame__img">
+              <figcaption class="hardware-frame__tag">
+                <span>Triple-Lens Array</span>
+                <span>Sapphire Optical Glass</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Interactive Photography Gallery -->
+        <div class="gallery" id="camera-gallery" data-reveal="up" aria-roledescription="carousel" aria-label="Sample photography gallery">
+          <div class="gallery__header">
+            <div>
+              <p class="eyebrow eyebrow--compact">Captured on Concept Optics</p>
+              <h3 class="subheading subheading--lg">Editorial sample archive</h3>
+            </div>
+            <div class="gallery__controls">
+              <button class="icon-btn" id="gallery-prev" type="button" aria-label="Previous image">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <span class="gallery__counter" id="gallery-counter" aria-live="polite">01 / 04</span>
+              <button class="icon-btn" id="gallery-next" type="button" aria-label="Next image">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery__viewport" tabindex="0" aria-label="Use left and right arrow keys to browse sample images">
+            <figure class="gallery__slide is-active" data-index="0">
+              <img src="assets/images/gallery-01-night.png" alt="Rain-slicked metropolitan skyscraper canyon at blue hour mirroring cool cyan and warm amber streetlights" width="1440" height="860" loading="lazy">
+            </figure>
+            <figure class="gallery__slide" data-index="1">
+              <img src="assets/images/gallery-02-fjord.png" alt="Jagged volcanic basalt ridges rising above a glassy glacial fjord under deep twilight mist" width="1440" height="860" loading="lazy">
+            </figure>
+            <figure class="gallery__slide" data-index="2">
+              <img src="assets/images/gallery-03-coastal.png" alt="Moonlit coastal sea-stacks silhouetted over long-exposure silky ocean waves under a luminous twilight corona" width="1440" height="860" loading="lazy">
+            </figure>
+            <figure class="gallery__slide" data-index="3">
+              <img src="assets/images/gallery-04-architecture.png" alt="Symmetrical upward architectural perspective inside a curved dark-titanium glass atrium lit by an electric-blue skylight" width="1440" height="860" loading="lazy">
+            </figure>
+          </div>
+
+          <div class="gallery__footer">
+            <div class="gallery__caption" id="gallery-caption" aria-live="polite">
+              <strong id="gallery-title">After the Rain, District 09</strong>
+              <p id="gallery-desc">Clean shadow separation and crisp specular wet-asphalt reflections from the 1-inch main sensor.</p>
+            </div>
+            <div class="gallery__meta" id="gallery-meta">
+              <span id="gallery-exif">24 mm · f/1.6 · ISO 400 · 1/60 s</span>
+            </div>
+          </div>
+
+          <div class="gallery__dots" role="tablist" aria-label="Choose gallery sample">
+            <button type="button" class="gallery__dot is-active" role="tab" aria-selected="true" aria-label="Sample 1: After the Rain" data-slide="0"></button>
+            <button type="button" class="gallery__dot" role="tab" aria-selected="false" aria-label="Sample 2: Basalt Fjord" data-slide="1"></button>
+            <button type="button" class="gallery__dot" role="tab" aria-selected="false" aria-label="Sample 3: Tidal Monoliths" data-slide="2"></button>
+            <button type="button" class="gallery__dot" role="tab" aria-selected="false" aria-label="Sample 4: Zenith Atrium" data-slide="3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Premium Design — Front, Rear & Side Views + 3 Colour Variants -->
+    <section class="design section" id="design" aria-labelledby="design-heading">
+      <div class="container">
+        <div class="design__header" data-reveal="up">
+          <div>
+            <p class="eyebrow">05 / Design</p>
+            <h2 class="section-title" id="design-heading">
+              Three finishes.<br><span class="text-muted">One exact geometry.</span>
+            </h2>
+          </div>
+
+          <div class="variant-picker" role="group" aria-label="Select CONNEXION X1 Ultra finish">
+            <p class="variant-picker__label">Finish: <strong id="variant-name">Obsidian Black</strong></p>
+            <div class="variant-swatches">
+              <button type="button" class="swatch is-active" data-variant="obsidian" aria-pressed="true" aria-label="Obsidian Black finish">
+                <span class="swatch__dot swatch__dot--obsidian" aria-hidden="true"></span>
+                <span>Obsidian Black</span>
+              </button>
+              <button type="button" class="swatch" data-variant="silver" aria-pressed="false" aria-label="Arctic Silver finish">
+                <span class="swatch__dot swatch__dot--silver" aria-hidden="true"></span>
+                <span>Arctic Silver</span>
+              </button>
+              <button type="button" class="swatch" data-variant="blue" aria-pressed="false" aria-label="Electric Blue finish">
+                <span class="swatch__dot swatch__dot--blue" aria-hidden="true"></span>
+                <span>Electric Blue</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simultaneous Front / Rear / Side orthographic lineup sharing identical proportions & camera layout -->
+        <div class="lineup" id="design-lineup" data-finish="obsidian" data-reveal="up">
+          <div class="lineup__glow" aria-hidden="true"></div>
+
+          <!-- Front Elevation -->
+          <figure class="elevation elevation--front">
+            <div class="elev-phone elev-phone--front" role="img" aria-label="Front view of CONNEXION X1 Ultra in Obsidian Black">
+              <div class="elev-phone__screen">
+                <img src="assets/images/hero-wallpaper.png" alt="Front screen view" class="screen-art" loading="lazy">
+                <span class="screen-camera" aria-hidden="true"></span>
+                <span class="screen-sheen" aria-hidden="true"></span>
+              </div>
+              <span class="elev-edge-shine" aria-hidden="true"></span>
+            </div>
+            <figcaption>
+              <strong>Front</strong>
+              <span>6.82" flat AMOLED · Symmetrical bezel</span>
+            </figcaption>
+          </figure>
+
+          <!-- Rear Elevation (Hero Centerpiece) -->
+          <figure class="elevation elevation--rear">
+            <div class="elev-phone elev-phone--rear" role="img" aria-label="Rear view of CONNEXION X1 Ultra in Obsidian Black showing vertical triple-camera titanium island">
+              <div class="elev-back-contour" aria-hidden="true"></div>
+              <div class="elev-camera-island" aria-hidden="true">
+                <span class="lens lens--main"><span class="lens__glass"></span></span>
+                <span class="lens lens--ultra"><span class="lens__glass"></span></span>
+                <span class="lens lens--tele"><span class="lens__glass lens__glass--prism"></span></span>
+                <span class="island-flash"></span>
+                <span class="island-laser"></span>
+              </div>
+              <div class="elev-wordmark" aria-hidden="true">CONNEXION</div>
+              <span class="elev-edge-shine" aria-hidden="true"></span>
+            </div>
+            <figcaption>
+              <strong>Rear</strong>
+              <span>Micro-blasted glass · Sculpted lens island</span>
+            </figcaption>
+          </figure>
+
+          <!-- Side Profile Elevation -->
+          <figure class="elevation elevation--side">
+            <div class="elev-side-wrap">
+              <div class="elev-phone--side" role="img" aria-label="Side profile of CONNEXION X1 Ultra showing 8.3 mm titanium frame, camera housing bump, and ultrasonic shoulder triggers">
+                <span class="side-bump" aria-hidden="true"></span>
+                <span class="side-antenna side-antenna--t" aria-hidden="true"></span>
+                <span class="side-trigger side-trigger--t" aria-hidden="true"></span>
+                <span class="side-vol" aria-hidden="true"></span>
+                <span class="side-pwr" aria-hidden="true"></span>
+                <span class="side-trigger side-trigger--b" aria-hidden="true"></span>
+                <span class="side-antenna side-antenna--b" aria-hidden="true"></span>
+              </div>
+            </div>
+            <figcaption>
+              <strong>Side</strong>
+              <span>8.3 mm profile · Ultrasonic triggers</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="design__note" id="variant-desc" aria-live="polite">
+          Obsidian Black — Deep matte micro-blasted dark glass paired with brushed charcoal Grade 5 titanium rails and an electric-blue primary lens ring.
+        </p>
+      </div>
+    </section>
+
+    <!-- 9. Interactive Specifications -->
+    <section class="specs section section--alt" id="specifications" aria-labelledby="specs-heading">
+      <div class="container">
+        <div class="specs__header" data-reveal="up">
+          <p class="eyebrow">06 / Specifications</p>
+          <h2 class="section-title" id="specs-heading">Built to the detail.</h2>
+          <p class="body-copy">
+            Explore the complete fictional specification sheet for the CONNEXION X1 Ultra. Consistent across every section above.
+          </p>
+        </div>
+
+        <div class="specs__explorer" data-reveal="up">
+          <div class="specs__tabs" role="tablist" aria-label="Specification categories">
+            <button type="button" class="spec-tab is-active" role="tab" id="tab-performance" aria-selected="true" aria-controls="panel-specs" data-cat="performance">Performance</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-display" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="display">Display</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-camera" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="camera">Camera</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-battery" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="battery">Battery</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-cooling" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="cooling">Cooling</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-storage" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="storage">Storage</button>
+            <button type="button" class="spec-tab" role="tab" id="tab-connectivity" aria-selected="false" aria-controls="panel-specs" tabindex="-1" data-cat="connectivity">Connectivity</button>
+          </div>
+
+          <div class="specs__panel" id="panel-specs" role="tabpanel" aria-labelledby="tab-performance" tabindex="0">
+            <div class="specs__panel-head">
+              <h3 id="specs-cat-title">Performance</h3>
+              <p id="specs-cat-summary">Flagship 3 nm compute platform tuned for sustained gaming frame stability.</p>
+            </div>
+            <dl class="specs__rows" id="specs-rows"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Final Reveal -->
+    <section class="finale section" id="finale" aria-labelledby="finale-heading">
+      <div class="finale__backdrop" aria-hidden="true">
+        <div class="finale__horizon"></div>
+        <div class="finale__silhouette">
+          <div class="sil-body">
+            <span class="sil-island"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container finale__content" data-reveal="up">
+        <p class="eyebrow">CONNEXION X1 Ultra</p>
+        <h2 class="finale__title" id="finale-heading">
+          YOUR NEXT LEVEL<br><span class="text-accent">STARTS HERE.</span>
+        </h2>
+        <p class="finale__sub">Power beyond limits.</p>
+        <a class="btn btn--primary btn--lg" href="#overview">Discover CONNEXION X1 Ultra</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#hero" aria-label="Back to top">
+          <svg class="brand__mark" viewBox="0 0 28 28" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M19.5 6.5L11.2 6.5C7.8 6.5 5 9.3 5 12.7L5 15.3C5 18.7 7.8 21.5 11.2 21.5L19.5 21.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/>
+            <path d="M13 14L23 14" stroke="#168CFF" stroke-width="2.4" stroke-linecap="square"/>
+            <circle cx="22" cy="7.5" r="2" fill="#00B8FF"/>
+          </svg>
+          <span class="brand__word">CONNEXION</span>
+        </a>
+        <p class="footer__copy">CONNEXION X1 Ultra — Fictional flagship product launch concept.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer navigation">
+        <a href="#overview">Overview</a>
+        <a href="#performance">Performance</a>
+        <a href="#display">Display</a>
+        <a href="#camera">Camera</a>
+        <a href="#design">Design</a>
+        <a href="#specifications">Specifications</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> CONNEXION Concept Studio. All specifications and hardware names are fictional.</p>
+      <a href="#hero" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
